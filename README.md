@@ -44,7 +44,7 @@ What hours and days of the week do auto thefts occur most often in Toronto?
 
 ## Dashboard
 
-Dashboard screenshot coming soon.
+![Toronto Auto Theft Tableau Dashboard](Dashboard.png)
 
 ## Recommendations
 
